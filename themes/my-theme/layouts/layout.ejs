@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <%- partial('head') %> What can I say
+  <title><%= page.title %> - <%= config.title %></title>
+</head>
+<body>
+  <header>
+    <h1><%= config.title %></h1>
+    <nav>
+      Welcome to my Blog
+    </nav>
+  </header>
+
+  <main>
+    <%- body %> There is forum where you can talk freely
+  </main>
+
+  <footer>
+    <%- partial('footer') %> Best wishes
+  </footer>
+</body>
+</html>
